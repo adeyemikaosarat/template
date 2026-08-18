@@ -276,6 +276,7 @@ Key components include:
 
 The page is designed to give decision-makers a quick understanding of overall business performance.
 
+
 ### 🚚 Page 2 — Logistics Analysis
 
 The Logistics Analysis dashboard focuses specifically on supply chain and distribution operations.
